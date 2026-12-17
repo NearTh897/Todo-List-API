@@ -1,0 +1,9 @@
+TODO_API_LIST/app/__pycache__/main.cpython-314.pyc
+TODO_API_LIST/app/todolist.db
+TODO_API_LIST/app/api/__pycache__/__init__.cpython-314.pyc
+TODO_API_LIST/app/api/models/__pycache__/__init__.cpython-314.pyc
+TODO_API_LIST/app/api/models/__pycache__/todo.cpython-314.pyc
+TODO_API_LIST/app/api/routes/__pycache__/__init__.cpython-314.pyc
+TODO_API_LIST/app/api/routes/__pycache__/todo.cpython-314.pyc
+TODO_API_LIST/app/api/schemas/__pycache__/__init__.cpython-314.pyc
+TODO_API_LIST/app/api/schemas/__pycache__/todo.cpython-314.pyc
